@@ -1,0 +1,621 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>iCare Home Loans — Something Better Is Coming</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+  :root {
+    --navy: #2D3A5A;
+    --navy-light: #3D4E78;
+    --terracotta: #C9604A;
+    --terracotta-light: #D97B68;
+    --sage: #7A9060;
+    --sage-light: #9AB07A;
+    --cream: #F7F3EC;
+    --cream-dark: #EDE8DF;
+    --white: #FFFFFF;
+    --text-muted: #6B7280;
+  }
+
+  html { scroll-behavior: smooth; }
+
+  body {
+    font-family: 'DM Sans', sans-serif;
+    background-color: var(--cream);
+    color: var(--navy);
+    min-height: 100vh;
+    overflow-x: hidden;
+  }
+
+  /* ── NAV ── */
+  nav {
+    position: fixed;
+    top: 0; left: 0; right: 0;
+    z-index: 100;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 1rem 2.5rem;
+    background: rgba(247, 243, 236, 0.92);
+    backdrop-filter: blur(8px);
+    border-bottom: 1px solid rgba(45,58,90,0.08);
+  }
+
+  .nav-logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    text-decoration: none;
+  }
+
+  .nav-logo svg { width: 36px; height: 36px; }
+
+  .nav-wordmark {
+    font-family: 'DM Sans', sans-serif;
+    font-size: 1.1rem;
+    font-weight: 500;
+    color: var(--navy);
+    letter-spacing: -0.01em;
+  }
+
+  .nav-wordmark span { color: var(--terracotta); }
+
+  .nav-contact {
+    font-size: 0.85rem;
+    font-weight: 500;
+    color: var(--navy);
+    text-decoration: none;
+    border: 1.5px solid var(--navy);
+    padding: 0.45rem 1.1rem;
+    border-radius: 100px;
+    transition: all 0.2s ease;
+  }
+
+  .nav-contact:hover {
+    background: var(--navy);
+    color: var(--cream);
+  }
+
+  /* ── HERO ── */
+  .hero {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 7rem 2rem 4rem;
+    position: relative;
+  }
+
+  .hero::before {
+    content: '';
+    position: absolute;
+    top: 0; left: 0; right: 0; bottom: 0;
+    background:
+      radial-gradient(ellipse 60% 50% at 20% 30%, rgba(201,96,74,0.07) 0%, transparent 70%),
+      radial-gradient(ellipse 50% 60% at 80% 70%, rgba(122,144,96,0.08) 0%, transparent 70%);
+    pointer-events: none;
+  }
+
+  .hero-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    background: var(--cream-dark);
+    border: 1px solid rgba(45,58,90,0.15);
+    border-radius: 100px;
+    padding: 0.4rem 1rem;
+    font-size: 0.78rem;
+    font-weight: 500;
+    color: var(--navy);
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    margin-bottom: 2rem;
+    position: relative;
+  }
+
+  .badge-dot {
+    width: 7px; height: 7px;
+    border-radius: 50%;
+    background: var(--terracotta);
+    animation: pulse 2s ease-in-out infinite;
+  }
+
+  @keyframes pulse {
+    0%, 100% { opacity: 1; transform: scale(1); }
+    50% { opacity: 0.5; transform: scale(0.8); }
+  }
+
+  .hero-headline {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(2.4rem, 5vw, 4rem);
+    font-weight: 600;
+    line-height: 1.18;
+    color: var(--navy);
+    max-width: 720px;
+    margin-bottom: 1.5rem;
+    position: relative;
+  }
+
+  .hero-headline em {
+    font-style: normal;
+    color: var(--terracotta);
+  }
+
+  .hero-sub {
+    font-size: 1.05rem;
+    font-weight: 300;
+    color: var(--text-muted);
+    max-width: 520px;
+    line-height: 1.7;
+    margin-bottom: 3rem;
+    position: relative;
+  }
+
+  /* ── EMAIL CAPTURE ── */
+  .capture-wrap {
+    display: flex;
+    gap: 0;
+    max-width: 440px;
+    width: 100%;
+    border-radius: 100px;
+    overflow: hidden;
+    box-shadow: 0 2px 20px rgba(45,58,90,0.12);
+    position: relative;
+    background: var(--white);
+  }
+
+  .capture-input {
+    flex: 1;
+    padding: 0.95rem 1.4rem;
+    border: none;
+    outline: none;
+    font-family: 'DM Sans', sans-serif;
+    font-size: 0.92rem;
+    color: var(--navy);
+    background: transparent;
+  }
+
+  .capture-input::placeholder { color: #9CA3AF; }
+
+  .capture-btn {
+    padding: 0.9rem 1.6rem;
+    background: var(--navy);
+    color: var(--white);
+    border: none;
+    cursor: pointer;
+    font-family: 'DM Sans', sans-serif;
+    font-size: 0.88rem;
+    font-weight: 500;
+    white-space: nowrap;
+    transition: background 0.2s ease;
+    border-radius: 0 100px 100px 0;
+  }
+
+  .capture-btn:hover { background: var(--navy-light); }
+
+  .capture-note {
+    font-size: 0.78rem;
+    color: var(--text-muted);
+    margin-top: 0.9rem;
+    position: relative;
+  }
+
+  /* ── SUCCESS MESSAGE ── */
+  .success-msg {
+    display: none;
+    align-items: center;
+    gap: 10px;
+    background: var(--white);
+    border: 1.5px solid var(--sage);
+    border-radius: 100px;
+    padding: 0.9rem 1.6rem;
+    font-size: 0.92rem;
+    font-weight: 500;
+    color: var(--sage);
+  }
+
+  .success-msg.show { display: flex; }
+
+  /* ── DIVIDER ── */
+  .section-divider {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    max-width: 120px;
+    margin: 4rem auto;
+  }
+
+  .divider-line { flex: 1; height: 1px; background: rgba(45,58,90,0.15); }
+  .divider-dot { width: 5px; height: 5px; border-radius: 50%; background: var(--terracotta); }
+
+  /* ── PILLARS ── */
+  .pillars {
+    padding: 2rem 2rem 6rem;
+    max-width: 960px;
+    margin: 0 auto;
+  }
+
+  .pillars-label {
+    text-align: center;
+    font-size: 0.78rem;
+    font-weight: 500;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--terracotta);
+    margin-bottom: 0.75rem;
+  }
+
+  .pillars-heading {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(1.5rem, 3vw, 2rem);
+    font-weight: 600;
+    text-align: center;
+    color: var(--navy);
+    margin-bottom: 3rem;
+  }
+
+  .pillars-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 1.5rem;
+  }
+
+  .pillar-card {
+    background: var(--white);
+    border-radius: 16px;
+    padding: 2rem;
+    border: 1px solid rgba(45,58,90,0.08);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+  }
+
+  .pillar-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 30px rgba(45,58,90,0.08);
+  }
+
+  .pillar-icon {
+    width: 44px; height: 44px;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 1.25rem;
+    font-size: 1.4rem;
+  }
+
+  .icon-terracotta { background: rgba(201,96,74,0.1); }
+  .icon-navy { background: rgba(45,58,90,0.08); }
+  .icon-sage { background: rgba(122,144,96,0.1); }
+
+  .pillar-title {
+    font-weight: 500;
+    font-size: 1rem;
+    color: var(--navy);
+    margin-bottom: 0.5rem;
+  }
+
+  .pillar-desc {
+    font-size: 0.88rem;
+    font-weight: 300;
+    color: var(--text-muted);
+    line-height: 1.65;
+  }
+
+  /* ── TIMELINE STRIP ── */
+  .timeline-strip {
+    background: var(--navy);
+    color: var(--white);
+    padding: 4rem 2rem;
+    text-align: center;
+  }
+
+  .timeline-strip p {
+    font-size: 0.78rem;
+    font-weight: 500;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--terracotta-light);
+    margin-bottom: 0.75rem;
+  }
+
+  .timeline-strip h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(1.4rem, 3vw, 1.9rem);
+    font-weight: 600;
+    max-width: 540px;
+    margin: 0 auto 2.5rem;
+    line-height: 1.3;
+    color: var(--cream);
+  }
+
+  .timeline-steps {
+    display: flex;
+    align-items: flex-start;
+    justify-content: center;
+    gap: 0;
+    max-width: 700px;
+    margin: 0 auto;
+    flex-wrap: wrap;
+  }
+
+  .t-step {
+    flex: 1;
+    min-width: 140px;
+    position: relative;
+    padding: 0 1rem;
+  }
+
+  .t-step:not(:last-child)::after {
+    content: '';
+    position: absolute;
+    top: 16px;
+    right: -1px;
+    width: 2px;
+    height: 32px;
+    background: rgba(247,243,236,0.15);
+    display: none;
+  }
+
+  .t-num {
+    font-family: 'Playfair Display', serif;
+    font-size: 2.2rem;
+    font-weight: 600;
+    color: var(--terracotta-light);
+    line-height: 1;
+    margin-bottom: 0.4rem;
+  }
+
+  .t-label {
+    font-size: 0.8rem;
+    font-weight: 400;
+    color: rgba(247,243,236,0.7);
+    line-height: 1.4;
+  }
+
+  .t-divider {
+    color: rgba(247,243,236,0.2);
+    font-size: 1.4rem;
+    margin-top: 0.5rem;
+    align-self: flex-start;
+    padding-top: 0.5rem;
+  }
+
+  /* ── ABOUT ── */
+  .about {
+    max-width: 640px;
+    margin: 0 auto;
+    padding: 5rem 2rem 4rem;
+    text-align: center;
+  }
+
+  .about-label {
+    font-size: 0.78rem;
+    font-weight: 500;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--sage);
+    margin-bottom: 0.75rem;
+  }
+
+  .about h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(1.5rem, 3vw, 2rem);
+    font-weight: 600;
+    color: var(--navy);
+    margin-bottom: 1.25rem;
+  }
+
+  .about p {
+    font-size: 0.95rem;
+    font-weight: 300;
+    color: var(--text-muted);
+    line-height: 1.8;
+  }
+
+  /* ── FOOTER ── */
+  footer {
+    border-top: 1px solid rgba(45,58,90,0.1);
+    padding: 2rem;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 1rem;
+  }
+
+  footer p {
+    font-size: 0.8rem;
+    color: var(--text-muted);
+  }
+
+  .footer-logo {
+    font-family: 'DM Sans', sans-serif;
+    font-size: 0.9rem;
+    font-weight: 500;
+    color: var(--navy);
+  }
+
+  .footer-logo span { color: var(--terracotta); }
+
+  /* ── RESPONSIVE ── */
+  @media (max-width: 600px) {
+    nav { padding: 1rem 1.25rem; }
+    .t-divider { display: none; }
+    .timeline-steps { gap: 1.5rem; }
+    footer { justify-content: center; text-align: center; }
+  }
+
+  /* ── FADE IN ── */
+  .fade-up {
+    opacity: 0;
+    transform: translateY(20px);
+    animation: fadeUp 0.7s ease forwards;
+  }
+
+  @keyframes fadeUp {
+    to { opacity: 1; transform: translateY(0); }
+  }
+
+  .fade-up:nth-child(1) { animation-delay: 0.1s; }
+  .fade-up:nth-child(2) { animation-delay: 0.25s; }
+  .fade-up:nth-child(3) { animation-delay: 0.4s; }
+  .fade-up:nth-child(4) { animation-delay: 0.55s; }
+  .fade-up:nth-child(5) { animation-delay: 0.65s; }
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav>
+  <a href="#" class="nav-logo">
+    <svg viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <rect width="36" height="36" rx="8" fill="#2D3A5A"/>
+      <path d="M18 8L28 16V28H22V22H14V28H8V16L18 8Z" fill="#7A9060"/>
+      <path d="M18 8L28 16V18L18 10L8 18V16L18 8Z" fill="#C9604A"/>
+      <path d="M18 14C15.8 14 14 15.8 14 18C14 20.2 18 24 18 24C18 24 22 20.2 22 18C22 15.8 20.2 14 18 14Z" fill="white" opacity="0.9"/>
+    </svg>
+    <span class="nav-wordmark">iCare<span>Home</span>Loans</span>
+  </a>
+  <a href="mailto:hello@icarehomeloans.com" class="nav-contact">Get in Touch</a>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-badge fade-up">
+    <span class="badge-dot"></span>
+    Launching Soon — Early Access Open
+  </div>
+
+  <h1 class="hero-headline fade-up">
+    Mortgage guidance that<br><em>actually puts you first</em>
+  </h1>
+
+  <p class="hero-sub fade-up">
+    A smarter way to navigate home financing — built for borrowers who deserve clear answers, not confusing fine print. Launching in 2025.
+  </p>
+
+  <div id="capture-container" class="fade-up">
+    <div class="capture-wrap" id="capture-form">
+      <input
+        type="email"
+        class="capture-input"
+        id="email-input"
+        placeholder="Enter your email address"
+        aria-label="Email address"
+      />
+      <button class="capture-btn" onclick="handleSubmit()">Notify Me</button>
+    </div>
+    <div class="success-msg" id="success-msg">
+      ✓ &nbsp;You're on the list — we'll be in touch.
+    </div>
+    <p class="capture-note" id="capture-note">No spam. No sales calls. Just a heads-up when we're ready.</p>
+  </div>
+</section>
+
+<!-- DIVIDER -->
+<div class="section-divider">
+  <div class="divider-line"></div>
+  <div class="divider-dot"></div>
+  <div class="divider-line"></div>
+</div>
+
+<!-- PILLARS -->
+<section class="pillars">
+  <p class="pillars-label">What We're Building</p>
+  <h2 class="pillars-heading">Mortgage clarity for real people</h2>
+
+  <div class="pillars-grid">
+    <div class="pillar-card">
+      <div class="pillar-icon icon-terracotta">🏡</div>
+      <p class="pillar-title">Program Awareness</p>
+      <p class="pillar-desc">Understand which mortgage programs exist and what they're designed for — without the jargon or the sales pressure.</p>
+    </div>
+
+    <div class="pillar-card">
+      <div class="pillar-icon icon-navy">📚</div>
+      <p class="pillar-title">Borrower Education</p>
+      <p class="pillar-desc">Plain-language guides covering the mortgage journey from pre-approval to closing — built around your questions, not ours.</p>
+    </div>
+
+    <div class="pillar-card">
+      <div class="pillar-icon icon-sage">🤝</div>
+      <p class="pillar-title">Trusted Connections</p>
+      <p class="pillar-desc">When you're ready to move forward, we connect you with loan officers who've earned that introduction — not the highest bidder.</p>
+    </div>
+  </div>
+</section>
+
+<!-- TIMELINE STRIP -->
+<section class="timeline-strip">
+  <p>The Roadmap</p>
+  <h2>Built carefully, so it works when it matters</h2>
+
+  <div class="timeline-steps">
+    <div class="t-step">
+      <div class="t-num">Now</div>
+      <div class="t-label">Building the foundation & content library</div>
+    </div>
+    <div class="t-divider">·</div>
+    <div class="t-step">
+      <div class="t-num">Q3</div>
+      <div class="t-label">Beta access for early list members</div>
+    </div>
+    <div class="t-divider">·</div>
+    <div class="t-step">
+      <div class="t-num">Q4</div>
+      <div class="t-label">Full platform launch</div>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section class="about">
+  <p class="about-label">About iCare Home Loans</p>
+  <h2>Built by someone who knows mortgage servicing from the inside</h2>
+  <p>
+    iCare Home Loans is a mortgage guidance platform designed to close the gap between what borrowers need to know and what they're actually told. We combine deep mortgage industry expertise with modern technology to deliver honest, education-first guidance — connecting informed buyers with loan officers who have earned the relationship.
+  </p>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-logo">iCare<span>Home</span>Loans</div>
+  <p>© 2025 iCarehomeloans LLC &nbsp;·&nbsp; Salt Lake City, UT &nbsp;·&nbsp; <a href="mailto:hello@icarehomeloans.com" style="color: inherit;">hello@icarehomeloans.com</a></p>
+</footer>
+
+<script>
+function handleSubmit() {
+  const input = document.getElementById('email-input');
+  const form = document.getElementById('capture-form');
+  const success = document.getElementById('success-msg');
+  const note = document.getElementById('capture-note');
+  const email = input.value.trim();
+
+  if (!email || !email.includes('@')) {
+    input.style.borderBottom = '2px solid #C9604A';
+    input.focus();
+    return;
+  }
+
+  form.style.display = 'none';
+  note.style.display = 'none';
+  success.classList.add('show');
+
+  console.log('Email captured:', email);
+}
+
+document.getElementById('email-input').addEventListener('keydown', function(e) {
+  if (e.key === 'Enter') handleSubmit();
+});
+</script>
+
+</body>
+</html>
