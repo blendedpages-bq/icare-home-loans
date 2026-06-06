@@ -5,27 +5,26 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>iCare Home Loans — Mortgage Insights Simplified</title>
   <meta name="description" content="iCare Home Loans is a data-driven mortgage insight platform dedicated to simplifying the mortgage journey for borrowers, lenders, and analysts.">
-  <link rel="icon" type="image/png" href="assets/images/favicon.png">
+  <link rel="icon" type="image/jpg" href="assets/images/Favicon.jpg">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Barlow+Semi+Condensed:wght@400;600;700&family=Montserrat:wght@400;500;600&display=swap" rel="stylesheet">
 
   <style>
-    /* ── Reset & Base ── */
     *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
 
     :root {
-      --navy:       #3B4278;   /* purple-navy — house body, primary text */
-      --navy-deep:  #1C2847;   /* dark navy — "Loans" text, deep shadow */
-      --navy-light: #EEEEF8;   /* light tint of navy */
-      --terracotta: #C4604A;   /* terracotta — "Home" text, roof, heart, CTA */
-      --terra-dk:   #A84A38;   /* terracotta hover */
-      --sage:       #8A9E6A;   /* sage green — roof accent, 3rd pillar */
-      --sage-lt:    #EEF2E8;   /* sage light tint */
-      --cream:      #FEFAE8;   /* warm cream — logo bg, off-white sections */
-      --dark:       #1C2847;   /* same as navy-deep for text */
-      --mid:        #6B7280;   /* neutral warm gray — readable, not link-blue */
-      --light:      #F8F7F2;   /* warm light bg */
+      --navy:       #3B4278;
+      --navy-deep:  #1C2847;
+      --navy-light: #EEEEF8;
+      --terracotta: #C4604A;
+      --terra-dk:   #A84A38;
+      --sage:       #8A9E6A;
+      --sage-lt:    #EEF2E8;
+      --cream:      #FEFAE8;
+      --dark:       #1C2847;
+      --mid:        #6B7280;
+      --light:      #F8F7F2;
       --white:      #FFFFFF;
       --divider:    rgba(59,66,120,0.12);
       --font-head:  'Barlow Semi Condensed', system-ui, sans-serif;
@@ -45,7 +44,6 @@
     img { display: block; max-width: 100%; height: auto; }
     a   { color: inherit; text-decoration: none; }
 
-    /* ── Layout ── */
     .container {
       width: 100%;
       max-width: 1160px;
@@ -70,7 +68,6 @@
       justify-content: space-between;
     }
 
-    /* Logo floats as a natural card — no color matching needed */
     .logo-wrap {
       display: inline-flex;
       align-items: center;
@@ -80,14 +77,8 @@
     }
 
     .logo-wrap:hover { opacity: 0.88; }
+    .logo-img { height: 46px; width: auto; display: block; }
 
-    .logo-img {
-      height: 46px;
-      width: auto;
-      display: block;
-    }
-
-    /* Nav links go white on dark bg */
     nav a {
       font-size: 1.45rem;
       font-weight: 600;
@@ -97,16 +88,9 @@
       transition: background 0.18s, color 0.18s;
     }
 
-    nav a:hover {
-      background: rgba(255,255,255,0.1);
-      color: #fff;
-    }
+    nav a:hover { background: rgba(255,255,255,0.1); color: #fff; }
 
-    nav {
-      display: flex;
-      align-items: center;
-      gap: 0.4rem;
-    }
+    nav { display: flex; align-items: center; gap: 0.4rem; }
 
     .btn {
       display: inline-block;
@@ -147,7 +131,6 @@
       border-bottom: 1px solid rgba(59,66,120,0.08);
     }
 
-    /* Subtle warm texture */
     .hero::before {
       content: '';
       position: absolute;
@@ -157,12 +140,8 @@
       pointer-events: none;
     }
 
-    .hero .container {
-      position: relative;
-      z-index: 1;
-    }
+    .hero .container { position: relative; z-index: 1; }
 
-    /* Two-column hero grid */
     .hero-grid {
       display: grid;
       grid-template-columns: 55fr 45fr;
@@ -233,12 +212,7 @@
 
     .btn-hero-ghost:hover { background: var(--navy); color: #fff; }
 
-    /* Hero right — audience stack */
-    .hero-audience-stack {
-      display: flex;
-      flex-direction: column;
-      gap: 1.4rem;
-    }
+    .hero-audience-stack { display: flex; flex-direction: column; gap: 1.4rem; }
 
     .audience-card {
       background: #fff;
@@ -252,28 +226,19 @@
       transition: transform 0.2s, box-shadow 0.2s;
     }
 
-    .audience-card:hover {
-      transform: translateX(4px);
-      box-shadow: 0 4px 20px rgba(28,40,71,0.1);
-    }
+    .audience-card:hover { transform: translateX(4px); box-shadow: 0 4px 20px rgba(28,40,71,0.1); }
 
     .audience-card-icon {
-      width: 46px;
-      height: 46px;
+      width: 46px; height: 46px;
       border-radius: 10px;
-      display: flex;
-      align-items: center;
-      justify-content: center;
+      display: flex; align-items: center; justify-content: center;
       flex-shrink: 0;
     }
 
     .audience-card-icon svg {
-      width: 24px;
-      height: 24px;
-      fill: none;
-      stroke-width: 2;
-      stroke-linecap: round;
-      stroke-linejoin: round;
+      width: 24px; height: 24px;
+      fill: none; stroke-width: 2;
+      stroke-linecap: round; stroke-linejoin: round;
     }
 
     .audience-card:nth-child(1) .audience-card-icon { background: var(--navy-light); }
@@ -286,17 +251,11 @@
     .audience-card-body strong {
       display: block;
       font-family: var(--font-head);
-      font-size: 1.7rem;
-      font-weight: 700;
-      color: var(--dark);
-      margin-bottom: 0.2rem;
+      font-size: 1.7rem; font-weight: 700;
+      color: var(--dark); margin-bottom: 0.2rem;
     }
 
-    .audience-card-body span {
-      font-size: 1.4rem;
-      color: var(--mid);
-      line-height: 1.4;
-    }
+    .audience-card-body span { font-size: 1.4rem; color: var(--mid); line-height: 1.4; }
 
     /* ── Trust bar ── */
     .trust-bar {
@@ -306,47 +265,32 @@
     }
 
     .trust-bar .container {
-      display: flex;
-      align-items: center;
-      gap: 4rem;
-      flex-wrap: wrap;
-      justify-content: center;
+      display: flex; align-items: center;
+      gap: 4rem; flex-wrap: wrap; justify-content: center;
     }
 
     .trust-item {
-      display: flex;
-      align-items: center;
-      gap: 0.9rem;
-      font-size: 1.45rem;
-      font-weight: 600;
-      color: var(--mid);
-      white-space: nowrap;
+      display: flex; align-items: center; gap: 0.9rem;
+      font-size: 1.45rem; font-weight: 600;
+      color: var(--mid); white-space: nowrap;
     }
 
     .trust-item svg {
-      width: 20px;
-      height: 20px;
-      fill: none;
-      stroke: var(--navy);
-      stroke-width: 2;
-      stroke-linecap: round;
-      stroke-linejoin: round;
-      flex-shrink: 0;
+      width: 20px; height: 20px; fill: none;
+      stroke: var(--navy); stroke-width: 2;
+      stroke-linecap: round; stroke-linejoin: round; flex-shrink: 0;
     }
 
-    /* ── Section base ── */
+    /* ── Sections ── */
     section { padding: 9rem 0; }
     section.alt { background: var(--light); }
     section.dark { background: var(--navy-deep); color: #fff; }
 
     .section-label {
       font-family: var(--font-body);
-      font-size: 1.2rem;
-      font-weight: 700;
-      letter-spacing: 0.2em;
-      text-transform: uppercase;
-      color: var(--terracotta);
-      margin-bottom: 1.2rem;
+      font-size: 1.2rem; font-weight: 700;
+      letter-spacing: 0.2em; text-transform: uppercase;
+      color: var(--terracotta); margin-bottom: 1.2rem;
     }
 
     .section-label.light { color: rgba(238,178,164,0.9); }
@@ -354,130 +298,81 @@
     h2 {
       font-family: var(--font-head);
       font-size: clamp(2.8rem, 4vw, 4rem);
-      font-weight: 700;
-      line-height: 1.12;
+      font-weight: 700; line-height: 1.12;
       letter-spacing: -0.01em;
-      color: var(--dark);
-      margin-bottom: 1.6rem;
+      color: var(--dark); margin-bottom: 1.6rem;
     }
 
     .dark h2 { color: #fff; }
 
     .section-lead {
-      font-size: 1.9rem;
-      line-height: 1.65;
-      color: var(--mid);
-      max-width: 680px;
+      font-size: 1.9rem; line-height: 1.65;
+      color: var(--mid); max-width: 680px;
     }
 
     .dark .section-lead { color: rgba(255,255,255,0.65); }
-
     p { line-height: 1.7; }
     p + p { margin-top: 1.4rem; }
 
-    /* ── About / Mission ── */
+    /* ── About ── */
     .about-grid {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 8rem;
-      align-items: center;
+      display: grid; grid-template-columns: 1fr 1fr;
+      gap: 8rem; align-items: center;
     }
 
     .about-visual {
       background: linear-gradient(160deg, var(--navy-deep) 0%, var(--navy) 100%);
-      border-radius: 20px;
-      padding: 4rem 3.6rem;
-      display: flex;
-      flex-direction: column;
-      gap: 1.6rem;
+      border-radius: 20px; padding: 4rem 3.6rem;
+      display: flex; flex-direction: column; gap: 1.6rem;
     }
 
     .value-card {
       background: rgba(255,255,255,0.07);
       border: 1px solid rgba(255,255,255,0.1);
-      border-radius: 12px;
-      padding: 2rem 2.2rem;
-      display: flex;
-      align-items: flex-start;
-      gap: 1.6rem;
+      border-radius: 12px; padding: 2rem 2.2rem;
+      display: flex; align-items: flex-start; gap: 1.6rem;
       transition: background 0.2s;
     }
 
     .value-card:hover { background: rgba(255,255,255,0.11); }
-
-    .value-card-accent {
-      background: rgba(196,96,74,0.12);
-      border-color: rgba(196,96,74,0.25);
-    }
+    .value-card-accent { background: rgba(196,96,74,0.12); border-color: rgba(196,96,74,0.25); }
 
     .value-card-icon {
-      width: 38px;
-      height: 38px;
-      border-radius: 8px;
+      width: 38px; height: 38px; border-radius: 8px;
       background: rgba(255,255,255,0.1);
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      flex-shrink: 0;
-      color: rgba(255,255,255,0.8);
+      display: flex; align-items: center; justify-content: center;
+      flex-shrink: 0; color: rgba(255,255,255,0.8);
     }
 
-    .value-card-icon svg {
-      width: 18px;
-      height: 18px;
-    }
-
-    .value-card-accent .value-card-icon {
-      background: rgba(196,96,74,0.25);
-      color: #E8906A;
-    }
+    .value-card-icon svg { width: 18px; height: 18px; }
+    .value-card-accent .value-card-icon { background: rgba(196,96,74,0.25); color: #E8906A; }
 
     .value-card strong {
-      display: block;
-      font-family: var(--font-head);
-      font-size: 1.7rem;
-      font-weight: 700;
-      color: #fff;
-      margin-bottom: 0.3rem;
+      display: block; font-family: var(--font-head);
+      font-size: 1.7rem; font-weight: 700; color: #fff; margin-bottom: 0.3rem;
     }
 
-    .value-card p {
-      font-size: 1.45rem;
-      color: rgba(255,255,255,0.6);
-      line-height: 1.55;
-      margin: 0;
-    }
+    .value-card p { font-size: 1.45rem; color: rgba(255,255,255,0.6); line-height: 1.55; margin: 0; }
 
-    /* ── Pillars / Who We Serve ── */
+    /* ── Pillars ── */
     .pillars-grid {
-      display: grid;
-      grid-template-columns: repeat(3, 1fr);
-      gap: 3.2rem;
-      margin-top: 5.6rem;
+      display: grid; grid-template-columns: repeat(3, 1fr);
+      gap: 3.2rem; margin-top: 5.6rem;
     }
 
     .pillar-card {
       background: var(--white);
       border: 1px solid var(--divider);
-      border-radius: 16px;
-      padding: 3.6rem 3rem 3rem;
-      position: relative;
-      transition: box-shadow 0.2s, transform 0.2s;
+      border-radius: 16px; padding: 3.6rem 3rem 3rem;
+      position: relative; transition: box-shadow 0.2s, transform 0.2s;
     }
 
-    .pillar-card:hover {
-      box-shadow: 0 12px 40px rgba(23,86,138,0.12);
-      transform: translateY(-3px);
-    }
+    .pillar-card:hover { box-shadow: 0 12px 40px rgba(23,86,138,0.12); transform: translateY(-3px); }
 
     .pillar-card::before {
-      content: '';
-      position: absolute;
-      top: 0;
-      left: 3rem;
-      right: 3rem;
-      height: 3px;
-      background: var(--navy);
+      content: ''; position: absolute;
+      top: 0; left: 3rem; right: 3rem;
+      height: 3px; background: var(--navy);
       border-radius: 0 0 4px 4px;
     }
 
@@ -485,13 +380,9 @@
     .pillar-card:nth-child(3)::before { background: var(--sage); }
 
     .pillar-icon {
-      width: 52px;
-      height: 52px;
-      border-radius: 12px;
+      width: 52px; height: 52px; border-radius: 12px;
       background: var(--navy-light);
-      display: flex;
-      align-items: center;
-      justify-content: center;
+      display: flex; align-items: center; justify-content: center;
       margin-bottom: 2rem;
     }
 
@@ -499,197 +390,157 @@
     .pillar-card:nth-child(3) .pillar-icon { background: var(--sage-lt); }
 
     .pillar-icon svg {
-      width: 26px;
-      height: 26px;
-      fill: none;
-      stroke: var(--navy);
-      stroke-width: 2;
-      stroke-linecap: round;
-      stroke-linejoin: round;
+      width: 26px; height: 26px; fill: none;
+      stroke: var(--navy); stroke-width: 2;
+      stroke-linecap: round; stroke-linejoin: round;
     }
 
     .pillar-card:nth-child(2) .pillar-icon svg { stroke: var(--terracotta); }
     .pillar-card:nth-child(3) .pillar-icon svg { stroke: var(--sage); }
 
     .pillar-card h3 {
-      font-family: var(--font-head);
-      font-size: 2.2rem;
-      font-weight: 700;
-      color: var(--dark);
-      margin-bottom: 0.6rem;
+      font-family: var(--font-head); font-size: 2.2rem;
+      font-weight: 700; color: var(--dark); margin-bottom: 0.6rem;
     }
 
     .pillar-audience {
-      font-size: 1.25rem;
-      font-weight: 700;
-      letter-spacing: 0.12em;
-      text-transform: uppercase;
-      color: var(--navy);
-      margin-bottom: 1.4rem;
+      font-size: 1.25rem; font-weight: 700;
+      letter-spacing: 0.12em; text-transform: uppercase;
+      color: var(--navy); margin-bottom: 1.4rem;
     }
 
     .pillar-card:nth-child(2) .pillar-audience { color: var(--terracotta); }
     .pillar-card:nth-child(3) .pillar-audience { color: var(--sage); }
-
-    .pillar-card p {
-      font-size: 1.6rem;
-      color: var(--mid);
-      line-height: 1.65;
-    }
+    .pillar-card p { font-size: 1.6rem; color: var(--mid); line-height: 1.65; }
 
     .pillar-list {
-      list-style: none;
-      margin-top: 1.6rem;
-      display: flex;
-      flex-direction: column;
-      gap: 0.8rem;
+      list-style: none; margin-top: 1.6rem;
+      display: flex; flex-direction: column; gap: 0.8rem;
     }
 
     .pillar-list li {
-      font-size: 1.5rem;
-      color: var(--mid);
-      padding-left: 1.8rem;
-      position: relative;
+      font-size: 1.5rem; color: var(--mid);
+      padding-left: 1.8rem; position: relative;
     }
 
     .pillar-list li::before {
-      content: '→';
-      position: absolute;
-      left: 0;
-      color: var(--navy);
-      font-weight: 700;
+      content: '→'; position: absolute; left: 0;
+      color: var(--navy); font-weight: 700;
     }
 
     .pillar-card:nth-child(2) .pillar-list li::before { color: var(--terracotta); }
     .pillar-card:nth-child(3) .pillar-list li::before { color: var(--sage); }
 
-    /* ── What We're Building ── */
+    /* ── Roadmap ── */
     .roadmap-grid {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 8rem;
-      align-items: start;
-      margin-top: 4rem;
+      display: grid; grid-template-columns: 1fr 1fr;
+      gap: 8rem; align-items: start; margin-top: 4rem;
     }
 
-    .roadmap-items {
-      display: flex;
-      flex-direction: column;
-      gap: 2.4rem;
-    }
+    .roadmap-items { display: flex; flex-direction: column; gap: 2.4rem; }
 
-    .roadmap-item {
-      display: flex;
-      gap: 2rem;
-      align-items: flex-start;
-    }
+    .roadmap-item { display: flex; gap: 2rem; align-items: flex-start; }
 
     .roadmap-step {
-      flex-shrink: 0;
-      width: 44px;
-      height: 44px;
+      flex-shrink: 0; width: 44px; height: 44px;
       border-radius: 50%;
       background: rgba(255,255,255,0.08);
       border: 2px solid rgba(255,255,255,0.2);
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      font-family: var(--font-head);
-      font-size: 1.6rem;
-      font-weight: 700;
-      color: rgba(255,255,255,0.6);
+      display: flex; align-items: center; justify-content: center;
+      font-family: var(--font-head); font-size: 1.6rem;
+      font-weight: 700; color: rgba(255,255,255,0.6);
     }
 
-    .roadmap-step.active {
-      background: var(--terracotta);
-      border-color: var(--terracotta);
-      color: #fff;
-    }
+    .roadmap-step.active { background: var(--terracotta); border-color: var(--terracotta); color: #fff; }
 
     .roadmap-item-body h4 {
-      font-family: var(--font-head);
-      font-size: 1.9rem;
-      font-weight: 700;
-      color: #fff;
-      margin-bottom: 0.4rem;
+      font-family: var(--font-head); font-size: 1.9rem;
+      font-weight: 700; color: #fff; margin-bottom: 0.4rem;
     }
 
-    .roadmap-item-body p {
-      font-size: 1.5rem;
-      color: rgba(255,255,255,0.55);
-      line-height: 1.6;
-    }
+    .roadmap-item-body p { font-size: 1.5rem; color: rgba(255,255,255,0.55); line-height: 1.6; }
 
     .timeline-badge {
-      display: inline-block;
-      font-size: 1.15rem;
-      font-weight: 700;
-      letter-spacing: 0.1em;
-      text-transform: uppercase;
-      color: var(--terracotta);
-      background: rgba(196,96,74,0.12);
-      padding: 0.3rem 0.9rem;
-      border-radius: 100px;
-      margin-top: 0.6rem;
+      display: inline-block; font-size: 1.15rem;
+      font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase;
+      color: var(--terracotta); background: rgba(196,96,74,0.12);
+      padding: 0.3rem 0.9rem; border-radius: 100px; margin-top: 0.6rem;
     }
 
     .roadmap-cta-box {
       background: rgba(255,255,255,0.05);
       border: 1px solid rgba(255,255,255,0.1);
-      border-radius: 16px;
-      padding: 4rem 3.6rem;
+      border-radius: 16px; padding: 4rem 3.6rem;
     }
 
     .roadmap-cta-box h3 {
-      font-family: var(--font-head);
-      font-size: 2.6rem;
-      font-weight: 700;
-      color: #fff;
-      margin-bottom: 1.2rem;
+      font-family: var(--font-head); font-size: 2.6rem;
+      font-weight: 700; color: #fff; margin-bottom: 1.2rem;
     }
 
     .roadmap-cta-box p {
-      font-size: 1.6rem;
-      color: rgba(255,255,255,0.6);
-      line-height: 1.65;
-      margin-bottom: 2.8rem;
+      font-size: 1.6rem; color: rgba(255,255,255,0.6);
+      line-height: 1.65; margin-bottom: 2.8rem;
     }
 
-    /* ── Contact CTA ── */
-    .cta-section {
-      background: linear-gradient(135deg, var(--light) 0%, var(--cream) 100%);
-      text-align: center;
-      padding: 9rem 0;
-    }
-
-    .cta-section h2 { color: var(--dark); max-width: 640px; margin: 0 auto 1.6rem; }
-
-    .cta-section .section-lead {
-      margin: 0 auto 3.6rem;
+    /* ── Coming Soon Banner ── */
+    .coming-soon {
+      background: var(--cream);
+      border-top: 1px solid rgba(59,66,120,0.1);
+      border-bottom: 1px solid rgba(59,66,120,0.1);
+      padding: 5rem 0;
       text-align: center;
     }
 
-    .cta-actions {
-      display: flex;
-      gap: 1.6rem;
-      justify-content: center;
-      flex-wrap: wrap;
+    .coming-soon-inner {
+      max-width: 560px;
+      margin: 0 auto;
     }
 
-    .contact-detail {
-      margin-top: 3.2rem;
-      font-size: 1.55rem;
-      color: var(--mid);
-    }
-
-    .contact-detail a {
+    .coming-soon-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: var(--navy-light);
+      border: 1px solid rgba(59,66,120,0.15);
+      border-radius: 100px;
+      padding: 0.5rem 1.4rem;
+      font-size: 1.2rem;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
       color: var(--navy);
-      font-weight: 600;
-      text-decoration: underline;
-      text-underline-offset: 3px;
+      margin-bottom: 2rem;
     }
 
-    .contact-detail a:hover { color: var(--terracotta); }
+    .coming-soon-dot {
+      width: 7px; height: 7px;
+      border-radius: 50%;
+      background: var(--terracotta);
+      animation: pulse 2s ease-in-out infinite;
+    }
+
+    @keyframes pulse {
+      0%, 100% { opacity: 1; transform: scale(1); }
+      50% { opacity: 0.4; transform: scale(0.75); }
+    }
+
+    .coming-soon h2 {
+      font-family: var(--font-head);
+      font-size: clamp(2.4rem, 3.5vw, 3.2rem);
+      font-weight: 700; color: var(--dark);
+      margin-bottom: 1.2rem;
+    }
+
+    .coming-soon p {
+      font-size: 1.7rem; color: var(--mid);
+      line-height: 1.7; margin-bottom: 2.8rem;
+    }
+
+    .coming-soon-actions {
+      display: flex; gap: 1.4rem;
+      justify-content: center; flex-wrap: wrap;
+    }
 
     /* ── Footer ── */
     footer {
@@ -699,34 +550,19 @@
     }
 
     footer .container {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      flex-wrap: wrap;
-      gap: 1.6rem;
+      display: flex; align-items: center;
+      justify-content: space-between; flex-wrap: wrap; gap: 1.6rem;
     }
 
-    .footer-brand {
-      font-family: var(--font-head);
-      font-size: 1.8rem;
-      font-weight: 700;
-      color: #fff;
-    }
-
+    .footer-brand { font-family: var(--font-head); font-size: 1.8rem; font-weight: 700; color: #fff; }
     footer p { font-size: 1.4rem; }
-
-    footer a {
-      color: rgba(255,255,255,0.5);
-      transition: color 0.15s;
-    }
-
+    footer a { color: rgba(255,255,255,0.5); transition: color 0.15s; }
     footer a:hover { color: #fff; }
 
     /* ── Responsive ── */
     @media (max-width: 960px) {
       .hero-grid { grid-template-columns: 1fr; gap: 4rem; }
-      .about-grid,
-      .roadmap-grid { grid-template-columns: 1fr; gap: 5rem; }
+      .about-grid, .roadmap-grid { grid-template-columns: 1fr; gap: 5rem; }
       .pillars-grid { grid-template-columns: 1fr; }
       section { padding: 7rem 0; }
     }
@@ -736,13 +572,14 @@
       .hero-actions { flex-direction: column; align-items: flex-start; }
       .trust-bar .container { gap: 2rem; justify-content: flex-start; }
       footer .container { flex-direction: column; text-align: center; }
+      .coming-soon-actions { flex-direction: column; align-items: center; }
     }
   </style>
 </head>
 
 <body>
 
-  <!-- ── Header ── -->
+  <!-- Header -->
   <header>
     <div class="container">
       <a href="/" class="logo-wrap" aria-label="iCare Home Loans Home">
@@ -752,17 +589,15 @@
         <a href="#about">About</a>
         <a href="#who-we-serve">Who We Serve</a>
         <a href="#building">What We're Building</a>
-        <a href="#contact" class="btn btn-primary" style="font-size:1.45rem;padding:0.8rem 1.8rem;">Connect</a>
+        <a href="#connect" class="btn btn-primary" style="font-size:1.45rem;padding:0.8rem 1.8rem;">Connect</a>
       </nav>
     </div>
   </header>
 
-  <!-- ── Hero ── -->
+  <!-- Hero -->
   <section class="hero">
     <div class="container">
       <div class="hero-grid">
-
-        <!-- Left: headline + text + CTAs -->
         <div>
           <p class="hero-eyebrow">Mortgage Intelligence Platform</p>
           <h1>The mortgage journey,<br><span>simplified by data.</span></h1>
@@ -772,12 +607,10 @@
             efficiency, and analysts the insight they need.
           </p>
           <div class="hero-actions">
-            <a href="#contact" class="btn btn-hero-primary">Get in Touch</a>
+            <a href="#connect" class="btn btn-hero-primary">Connect on LinkedIn</a>
             <a href="#about" class="btn btn-hero-ghost">Learn More</a>
           </div>
         </div>
-
-        <!-- Right: who we serve cards -->
         <div class="hero-audience-stack">
           <div class="audience-card">
             <div class="audience-card-icon">
@@ -807,12 +640,11 @@
             </div>
           </div>
         </div>
-
       </div>
     </div>
   </section>
 
-  <!-- ── Trust Bar ── -->
+  <!-- Trust Bar -->
   <div class="trust-bar">
     <div class="container">
       <div class="trust-item">
@@ -834,7 +666,7 @@
     </div>
   </div>
 
-  <!-- ── About / Mission ── -->
+  <!-- About -->
   <section id="about">
     <div class="container">
       <div class="about-grid">
@@ -899,7 +731,7 @@
     </div>
   </section>
 
-  <!-- ── Who We Serve ── -->
+  <!-- Who We Serve -->
   <section class="alt" id="who-we-serve">
     <div class="container">
       <p class="section-label">Who We Serve</p>
@@ -909,8 +741,6 @@
         following market data — iCare is being built with you in mind.
       </p>
       <div class="pillars-grid">
-
-        <!-- Borrowers -->
         <div class="pillar-card">
           <div class="pillar-icon">
             <svg viewBox="0 0 24 24"><path d="M3 9.5L12 3l9 6.5V20a1 1 0 01-1 1H4a1 1 0 01-1-1V9.5z"/><path d="M9 21V12h6v9"/></svg>
@@ -924,8 +754,6 @@
             <li>Know what questions to ask your lender</li>
           </ul>
         </div>
-
-        <!-- Lenders -->
         <div class="pillar-card">
           <div class="pillar-icon">
             <svg viewBox="0 0 24 24"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 3H8L2 7h20l-6-4z"/><path d="M12 12v5M9 14.5h6"/></svg>
@@ -939,8 +767,6 @@
             <li>Streamlined insight sharing</li>
           </ul>
         </div>
-
-        <!-- Analysts -->
         <div class="pillar-card">
           <div class="pillar-icon">
             <svg viewBox="0 0 24 24"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg>
@@ -954,12 +780,11 @@
             <li>Research-grade insights platform</li>
           </ul>
         </div>
-
       </div>
     </div>
   </section>
 
-  <!-- ── What We're Building ── -->
+  <!-- What We're Building -->
   <section class="dark" id="building">
     <div class="container">
       <div class="roadmap-grid">
@@ -968,7 +793,7 @@
           <h2>A platform in progress. A brand with purpose.</h2>
           <p class="section-lead" style="margin-top:1.6rem;">
             iCare Home Loans is in active development. Here's what's underway — and where
-            we're headed over the next 9–12 months.
+            we're headed over the next 12 months.
           </p>
           <div class="roadmap-items" style="margin-top:4rem;">
             <div class="roadmap-item">
@@ -976,23 +801,23 @@
               <div class="roadmap-item-body">
                 <h4>Brand &amp; Content Foundation</h4>
                 <p>Establishing the iCare voice through mortgage insights, data analysis, and educational content for all three audiences.</p>
-                <span class="timeline-badge">In Progress — Now</span>
+                <span class="timeline-badge">Beginning Soon</span>
               </div>
             </div>
             <div class="roadmap-item">
               <div class="roadmap-step">2</div>
               <div class="roadmap-item-body">
-                <h4>Data Analytics Platform</h4>
-                <p>Building the core data layer — structured mortgage market data, rate trend tracking, and borrower intelligence tools.</p>
-                <span class="timeline-badge">Q3–Q4 2025</span>
+                <h4>Compliance &amp; Intelligence Layer</h4>
+                <p>Building the core compliance framework and behavioral data layer that ensures every consumer interaction is accurate, safe, and audit-ready.</p>
+                <span class="timeline-badge">Late 2026</span>
               </div>
             </div>
             <div class="roadmap-item">
               <div class="roadmap-step">3</div>
               <div class="roadmap-item-body">
-                <h4>Lead Generation &amp; Lender Connect</h4>
-                <p>Connecting qualified borrowers with the right lenders using data-matched insights and streamlined intake.</p>
-                <span class="timeline-badge">2026</span>
+                <h4>Full Platform Launch</h4>
+                <p>Connecting qualified borrowers with the right lenders using data-matched insights, program awareness tools, and streamlined intake.</p>
+                <span class="timeline-badge">Early 2027</span>
               </div>
             </div>
           </div>
@@ -1002,44 +827,40 @@
           <p>
             We're publishing mortgage insights, data commentary, and platform updates
             as we build. If you're a borrower, lender, or analyst who wants to follow
-            along — or be part of the early access program — we'd love to hear from you.
+            along — or be part of the early access program — connect with us on LinkedIn.
           </p>
-          <a href="#contact" class="btn btn-primary" style="font-size:1.6rem;padding:1.3rem 3rem;">Connect with iCare</a>
+          <a href="https://www.linkedin.com/in/jarrethayes" target="_blank" rel="noopener" class="btn btn-primary" style="font-size:1.6rem;padding:1.3rem 3rem;">Follow on LinkedIn</a>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- ── Contact CTA ── -->
-  <section class="cta-section" id="contact">
-    <div class="container">
-      <p class="section-label" style="text-align:center;">Let's Talk</p>
-      <h2>Ready to simplify your mortgage journey?</h2>
-      <p class="section-lead">
-        Whether you have questions, want to explore a partnership, or just want
-        to follow our progress — we're easy to reach.
-      </p>
-      <div class="cta-actions">
-        <a href="mailto:hello@icarehomeloans.com" class="btn btn-primary" style="font-size:1.6rem;padding:1.3rem 3rem;">
-          Email Us
-        </a>
-        <a href="#who-we-serve" class="btn btn-outline" style="font-size:1.6rem;padding:1.3rem 3rem;">
-          Who We Serve
-        </a>
+  <!-- Coming Soon -->
+  <section class="coming-soon" id="connect">
+    <div class="coming-soon-inner">
+      <div class="coming-soon-badge">
+        <span class="coming-soon-dot"></span>
+        Platform Coming Soon
       </div>
-      <p class="contact-detail">
-        Or reach us directly at <a href="mailto:hello@icarehomeloans.com">hello@icarehomeloans.com</a>
+      <h2>Something better is being built.</h2>
+      <p>
+        Full platform access, borrower tools, and lender connect features are on the way.
+        In the meantime, follow the build on LinkedIn for updates, insights, and early access news.
       </p>
+      <div class="coming-soon-actions">
+        <a href="https://www.linkedin.com/in/jarrethayes" target="_blank" rel="noopener" class="btn btn-primary" style="font-size:1.6rem;padding:1.3rem 3rem;">Connect on LinkedIn</a>
+        <a href="#about" class="btn btn-outline" style="font-size:1.6rem;padding:1.3rem 3rem;">Learn More</a>
+      </div>
     </div>
   </section>
 
-  <!-- ── Footer ── -->
+  <!-- Footer -->
   <footer>
     <div class="container">
       <div class="footer-brand">iCare Home Loans</div>
-      <p>&copy; 2025 iCare Home Loans. All rights reserved.</p>
+      <p>&copy; 2026 iCare Home Loans. All rights reserved.</p>
       <p>
-        <a href="mailto:hello@icarehomeloans.com">hello@icarehomeloans.com</a>
+        <a href="https://www.linkedin.com/in/jarrethayes" target="_blank" rel="noopener">LinkedIn</a>
       </p>
     </div>
   </footer>
